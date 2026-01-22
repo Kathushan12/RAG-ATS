@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]==0.30.6
+pydantic
+pydantic-settings
+python-multipart
+pdfplumber
+python-docx
+requests
+numpy
+scikit-learn
+sentence-transformers
+rank-bm25

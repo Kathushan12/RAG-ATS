@@ -1,0 +1,36 @@
+STUDY MATERIAL
+Email: newstudymaterial123@gmail.com | Location: Sri Lanka | GitHub: https://github.com/your-username | LinkedIn: https://linkedin.com/in/your-handle
+
+SUMMARY
+Aspiring ML/AI Engineer focused on Retrieval-Augmented Generation (RAG), NLP, and full-stack AI apps. Built end-to-end projects using Python, FastAPI, and Next.js, including document ingestion, hybrid retrieval (BM25 + embeddings), and evaluation metrics.
+
+SKILLS
+Programming: Python, JavaScript, TypeScript
+ML/NLP: scikit-learn, sentence-transformers, embeddings, RAG pipelines, evaluation
+Backend: FastAPI, REST APIs, Uvicorn
+Frontend: Next.js, React, Tailwind CSS
+Databases: PostgreSQL (basic), SQLite (basic)
+DevOps: Git, Docker (basic)
+
+PROJECTS
+1) RAG-ATS: Resume + Job Match Assistant (Full Stack)
+- Built a full-stack application that compares a resume with a job description and generates ATS-friendly bullets mapped to job requirements.
+- Implemented hybrid retrieval using BM25 + embedding similarity and returned evidence chunks to support bullet generation.
+- Added requirement-level match scoring and a bullet→requirement alignment score using cosine similarity on embeddings.
+
+2) Agentic AI Planner (FastAPI)
+- Created an agent-style workflow that decomposes tasks into steps and produces structured outputs.
+- Designed modular components for planning and execution with clean APIs and logging.
+
+3) House Price Prediction (ML + Gradio)
+- Developed an end-to-end regression pipeline with preprocessing, model training, and evaluation.
+- Deployed as a simple UI to allow user inputs and real-time predictions.
+
+EXPERIENCE
+Self-Directed Projects (2025)
+- Built multiple ML + RAG prototypes and deployed local apps for demos.
+- Practiced clean backend architecture (services, schemas), and built responsive UIs for non-technical users.
+
+EDUCATION
+Undergraduate / Self-learning (ongoing)
+- Focus: Machine Learning, NLP, RAG, and Software Engineering fundamentals.
